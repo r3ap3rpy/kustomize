@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: r3ap3rpy-kustomize
+  name: r3ap3rpy-kustomize
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: r3ap3rpy-kustomize
+  template:
+    metadata:
+      labels:
+        app: r3ap3rpy-kustomize
+    spec:
+      containers:
+      - image: r3ap3rpy/kustomize
+        name: kustomize

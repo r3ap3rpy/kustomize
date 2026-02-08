@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Service
+metadata:
+  labels:
+    app: r3ap3rpy-kustomize
+  name: r3ap3rpy-kustomize-service
+spec:
+  ports:
+  - port: 8080
+    protocol: TCP
+    targetPort: 8080
+  selector:
+    app: r3ap3rpy-kustomize
+  type: LoadBalancer
